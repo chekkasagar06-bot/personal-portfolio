@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sagar's professional portfolio - Computer Science Engineer and Frontend Developer.">
+  <title>Sagar | Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home">Sagar<span>.</span></a>
+      <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Toggle navigation">
+      <label class="menu-icon" for="menu-toggle"><span></span><span></span><span></span></label>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Internship</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a class="nav-contact" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES</p>
+          <p class="intro">Hello, I'm</p>
+          <h1>Sagar <span>Chekka</span></h1>
+          <h2>Frontend Developer</h2>
+          <p class="hero-description">
+            I build clean, responsive and user-friendly web experiences.
+            I enjoy turning ideas into practical websites using modern web technologies.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View My Work</a>
+            <a class="button button-outline" href="#contact">Get In Touch</a>
+          </div>
+          <div class="hero-socials">
+            <!-- Replace # with your actual profile URLs -->
+            <a href="#" aria-label="GitHub profile">GitHub ↗</a>
+            <a href="#" aria-label="LinkedIn profile">LinkedIn ↗</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="photo-frame">
+            <!-- Add your image in this folder and name it profile.jpg -->
+            <img src="profile.jpg" alt="Portrait of Sagar"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+            <div class="photo-placeholder" aria-label="Profile photo placeholder">
+              <span>SC</span>
+              <small>Add your photo as <b>profile.jpg</b></small>
+            </div>
+          </div>
+          <div class="floating-note"><span>✦</span> Building for the web</div>
+          <div class="hero-shape"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="about">
+      <div class="container narrow">
+        <p class="section-kicker">GET TO KNOW ME</p>
+        <h2 class="section-title">About <span>Me</span></h2>
+        <p class="section-lead">
+          I am a Computer Science and Engineering graduate from Raghu Engineering College
+          with an interest in frontend development and building useful web applications.
+          I have hands-on experience with HTML, CSS, JavaScript and Python, and I am
+          continuously improving my development and problem-solving skills.
+        </p>
+        <div class="about-facts">
+          <div><strong>CSE</strong><span>Engineering background</span></div>
+          <div><strong>Web</strong><span>Frontend development</span></div>
+          <div><strong>Team</strong><span>Collaborative mindset</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="container">
+        <p class="section-kicker">MY BACKGROUND</p>
+        <h2 class="section-title">Education</h2>
+        <article class="timeline-card">
+          <div class="timeline-mark"></div>
+          <div>
+            <span class="card-label">BACHELOR'S DEGREE</span>
+            <h3>B.Tech – Computer Science and Engineering</h3>
+            <p class="muted">Raghu Engineering College</p>
+            <p class="card-copy">Add your university name and graduation year here.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="skills">
+      <div class="container">
+        <p class="section-kicker">WHAT I WORK WITH</p>
+        <h2 class="section-title">Technical <span>Skills</span></h2>
+        <p class="section-lead">Technologies and tools I have studied and used in projects.</p>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon">5</div><h3>HTML5</h3><p>Semantic page structure</p></article>
+          <article class="skill-card"><div class="skill-icon">#</div><h3>CSS3</h3><p>Layouts and responsive styling</p></article>
+          <article class="skill-card"><div class="skill-icon">JS</div><h3>JavaScript</h3><p>Interactive web experiences</p></article>
+          <article class="skill-card"><div class="skill-icon">Py</div><h3>Python</h3><p>Programming fundamentals</p></article>
+          <article class="skill-card"><div class="skill-icon">J</div><h3>Java</h3><p>Programming fundamentals</p></article>
+          <article class="skill-card"><div class="skill-icon">SQL</div><h3>SQL</h3><p>Database queries</p></article>
+          <article class="skill-card"><div class="skill-icon">R</div><h3>React.js</h3><p>Component-based UI</p></article>
+          <article class="skill-card"><div class="skill-icon">G</div><h3>Git / GitHub</h3><p>Version control basics</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="container">
+        <p class="section-kicker">LEARNING THROUGH EXPERIENCE</p>
+        <h2 class="section-title">Internship <span>Experience</span></h2>
+        <article class="experience-card">
+          <div class="experience-top">
+            <div>
+              <span class="card-label">INTERNSHIP</span>
+              <h3>ApexPlanet Software Pvt. Ltd.</h3>
+              <p class="muted">Visakhapatnam, India</p>
+            </div>
+            <span class="experience-badge">Software Development</span>
+          </div>
+          <ul class="check-list">
+            <li>Worked on practical software and web development learning tasks.</li>
+            <li>Applied HTML, CSS and JavaScript concepts to create and style web pages.</li>
+            <li>Practiced writing structured code and improving page usability.</li>
+            <li>Developed problem-solving and independent learning skills.</li>
+          </ul>
+          <p class="edit-note">Update these points to match the exact tasks you completed during your internship.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="projects">
+      <div class="container">
+        <p class="section-kicker">SOME THINGS I'VE BUILT</p>
+        <h2 class="section-title">Featured <span>Project</span></h2>
+        <article class="project-card">
+          <div class="project-art" aria-hidden="true">
+            <div class="project-window">
+              <div class="window-dots"><i></i><i></i><i></i></div>
+              <div class="farm-symbol">✳</div>
+              <strong>KISSAN</strong>
+              <span>Farmer's World</span>
+              <div class="project-lines"><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="card-label">WEB APPLICATION</span>
+            <h3>KISSAN – Farmer's World</h3>
+            <p>
+              A farmer-focused web application designed to provide crop information
+              and a simple user experience. The application includes registration,
+              login, a personalized dashboard and crop-related information.
+            </p>
+            <div class="tag-list">
+              <span>Python</span><span>Flask</span><span>SQLite</span>
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-box">
+        <p class="section-kicker">LET'S CONNECT</p>
+        <h2 class="section-title">Have a project or opportunity?</h2>
+        <p class="section-lead">I would be happy to connect and discuss opportunities in frontend and web development.</p>
+        <!-- Replace the sample email with your real email address -->
+        <a class="button button-primary" href="mailto:yourmail@example.com">Email Me</a>
+        <div class="contact-links">
+          <a href="mailto:yourmail@example.com">yourmail@example.com</a>
+          <a href="#">GitHub</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home">Sagar<span>.</span></a>
+      <p>© 2026 Sagar Chekka. All rights reserved.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
